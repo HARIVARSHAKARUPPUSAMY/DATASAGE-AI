@@ -1,0 +1,6 @@
+{
+  "name": "DataSage AI – Universal Data Intelligence & Prediction Platform",
+  "description": "Upload structured CSV and Excel datasets to run automated data cleaning, statistical EDA, interactive Plotly visualizations, leak-free ML model training, SHAP explainability, Gemini data Q&A, real-time predictions, and PDF/Excel reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
